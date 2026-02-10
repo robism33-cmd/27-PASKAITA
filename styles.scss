@@ -1,0 +1,66 @@
+// variables
+// Teksto fontas visur taspats
+$font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+// border-radius 8px panaudota 15 kartu
+$border-rad-sm: "8px";
+//padding 8px panaudota 8 kartai
+$padding-lg: "20px";
+//padding 8px panaudota 4 kartus
+$padding-md: "12px";
+//color 4a90e2 panaudota 4 kartus
+$color-first: "4a90e2";
+//margin-top 40panaudota  3 kartus
+$mt-lg: "40px";
+//border-left 4px panaudota 3 kartus
+$b-sm: "4px solid #4a90e2";
+//background #2f2f2f panaudota 2 kartus
+$bg-primary: "#2f2f2f";
+// kiti kintamieji panaudoti po vieną kartą
+// sunkiai įvardinamos spalvos:
+$bg-secondary: "#f5f5f5";
+$color-second: "#333333";
+$color-third: "#6666";
+$color-fourth: "#999999";
+$p-sm: "10px 16px";
+$margin-y-lg: "40px";
+$ml-lg: "40px";
+$mr-lg: "40px";
+$mb-lg: "40px";
+$max-w-def: "1200px";
+$ml-def: "auto";
+$mr-def: "auto";
+$mx-def: "auto";
+$font-w-lg: "600";
+$bg-first: "#fafafa";
+$fs-32: "32px";
+$fs-28: "28px";
+$fs-24: "24px";
+$fw-600: "600";
+$l-height-md: "1.6";
+$max-w-xl: "1000px";
+$max-w-md: "600px";
+
+// Mixin
+@mixin container($max-w-xl) {
+  margin: 40px auto;
+  max-width: $max-w-xl;
+}
+@mixin container-small($max-w-md) {
+  margin: 40px auto;
+  max-width: $max-w-md;
+}
+@mixin container-dark {
+  background: $bg-primary;
+  color: $color-second;
+  padding: $padding-lg;
+  border-radius: $border-rad-sm;
+}
+
+@mixin btn {
+  padding: $p-sm;
+  background: $color-first;
+  border-radius: $border-rad-sm;
+  color: white;
+  font-weight: $fw-600;
+  transition: 0, 2s;
+}

@@ -1,0 +1,264 @@
+/* 
+===========================================================
+ UŽDUOTIS – CSS → SCSS REFAKTORAVIMAS
+===========================================================
+
+Šis CSS failas yra netvarkingas. Jūsų užduotis
+panaudojant SCSS, pertvarkyti kodą į tvarkingą,
+aiškų ir profesionalų projektą.
+
+KĄ REIKIA ATLIKTI:
+
+1) IŠKELKITE KINTAMUOSIUS (variables):
+2) SUKURKITE MIXIN'Ų:
+3) NAUDOKITE NESTING:
+4) NAUDOKITE ARITMETIKĄ
+5) SUKURKITE STRUKTŪRA
+
+===========================================================
+*/
+
+body {
+  margin: 0px;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: #333;
+  background-color: #fafafa;
+}
+
+h1 {
+  font-size: 32px;
+  color: #4a90e2;
+}
+
+h2 {
+  font-size: 28px;
+  color: #4a90e2;
+}
+
+h3 {
+  font-size: 24px;
+  color: #4a90e2;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.container {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.container-small {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.container-dark {
+  background: #2f2f2f;
+  padding: 20px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #f5a623;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #d98f1e;
+}
+
+.btn-secondary {
+  padding: 10px 16px;
+  background: #4a90e2;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background: #2f6bb5;
+}
+
+.btn-large {
+  padding: 16px 24px;
+  background: #f5a623;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+.center-block {
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+}
+
+.center-block-tall {
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.card-dark {
+  background: #333;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #222;
+  color: white;
+}
+
+.card-success {
+  background: #b6f7c8;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #4cd964;
+}
+
+.card-danger {
+  background: #f7b3c5;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e94e77;
+}
+
+.alert {
+  padding: 20px;
+  background: #f7b3c5;
+  border-left: 4px solid #e94e77;
+  border-radius: 8px;
+}
+
+.alert-info {
+  padding: 20px;
+  background: #b3dbff;
+  border-left: 4px solid #4a90e2;
+  border-radius: 8px;
+}
+
+.alert-success {
+  padding: 20px;
+  background: #b6f7c8;
+  border-left: 4px solid #4cd964;
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.table th {
+  background: #f3f3f4;
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table-dark {
+  background: #2f2f2f;
+  color: white;
+}
+
+.table-dark th {
+  background: #1f1f1f;
+  padding: 12px;
+  border-bottom: 1px solid #444;
+}
+
+.table-dark td {
+  padding: 12px;
+  border-bottom: 1px solid #555;
+}
+
+.text-primary {
+  color: #4a90e2;
+}
+.text-secondary {
+  color: #f5a623;
+}
+.text-danger {
+  color: #e94e77;
+}
+.text-success {
+  color: #4cd964;
+}
+.text-muted {
+  color: #888;
+}
+.text-dark {
+  color: #333;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.mt-40 {
+  margin-top: 40px;
+}
+
+.pt-10 {
+  padding-top: 10px;
+}
+.pt-20 {
+  padding-top: 20px;
+}
+.pt-30 {
+  padding-top: 30px;
+}
+.pt-40 {
+  padding-top: 40px;
+}
+
+.box {
+  width: calc(100% - 32px);
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.box-small {
+  width: calc(100% - 20px);
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+}

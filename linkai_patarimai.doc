@@ -1,0 +1,53 @@
+https://nodejs.org/en/download
+https://nodejs.org/en
+
+Klaida: + CategoryInfo : SecurityError:(:) [], PSSecurityException + FullyQualifiedErrorId: UnautorizedAccess ir npn: File C:\Program Files|nodejs|npn.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Excecution_Policies at https:/go.microosoft.com/fwlink??LinkID135170. At line:1 char:1 +npm isass
+
+Powershelle reikia parašyt Set-ExecutionPolicy -ExecutionPolicy Unrestricted. Tik powershell reikės su admin įjungti.
+npm init -y
+npm install sass
+npm init -y
+npm -v
+instrukcija nepavykstant paleisti npm init -y
+1. Paleisti powershel admino teisėmis.
+2. Set_ExecutionPolicy RemoteSigned (Laikinas išjungimas saugumo sumetimais: Set-ExecutionPolicy -Scope Process _ExecutionPolicy Bypass)
+3. Atsakytį į nuotolinį prisijungimą Y.
+4. Restartuoti Powershell.
+5. Paleisti per PowerShell npm i sass (tai turėtų lesiti atlikti ir per visual code terminal).
+6. Toliau visos komandos: npm init -y; npm install sass; npm init -y; npm -v; npn run watch; sass --watch sccs:css veikia.
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+"sass:watch": "sass --watch styles/styles.scss styles.css"
+npm run sass:watch
+
+
+ "scripts": {
+    "sass": "sass styles/styles.scss styles.css",
+    "sass:watch": "sass --watch styles/styles.scss styles.css"
+  },
+
+
+A. npm init -y inicijuoja nodą;
+B. npm i sass sukuria paackage-lock.json ir package.json;
+C. npn run watch arba sass --watch sccs:css
+
+// Nesting
+.container {
+  margin: $spacing-xl;
+
+  h2 {
+    color: $secondary-color;
+  }
+
+  p {
+    color: green;
+
+    span {
+      color: violet;
+    }
+  }
+
+  .btn {
+    padding: 10px 20px;
+    background-color: $primary-color;
+  }
+}
